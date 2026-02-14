@@ -1,1 +1,69 @@
-/* your code here */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.footer {
+    background-color: black;
+    color: white;
+    padding: 40px 80px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.logo {
+    font-weight: normal;
+    font-size: 40px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+}
+
+/* Social Colors */
+.fb { background-color: #3b5998; }
+.tw { background-color: #1da1f2; }
+.ig { background-color: #e1306c; }
+.li { background-color: #0077b5; }
+.yt { background-color: #ff0000; }
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.column h3 {
+    border-bottom: 2px solid white;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.column p {
+    color: #cccccc;
+    margin: 8px 0;
+}
+
+.footer-bottom {
+    background-color: #2f3542;
+    color: #cccccc;
+    padding: 15px 80px;
+    display: flex;
+    justify-content: space-between;
+}
